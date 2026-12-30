@@ -1,13 +1,45 @@
-:root{--paper:#f3ecdc;--paper-dark:#e8dec5;--ink:#1a1612;--ink-soft:#3a342a;--red:#b91d2a;--blue:#2a6db0}
-@media (prefers-color-scheme:dark){:root{--paper:#2a1f17;--paper-dark:#332619;--ink:#e8dec5;--ink-soft:#c9bba0;--red:#c04555;--blue:#7ba8d8}}
+@font-face{font-family:Geologica;src:url(geologica-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geologica;src:url(geologica-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--gece:#0D3B3E;--gece2:#134A4D;--kirec:#E9EFEB;--kart:#FBFCFA;--ink:#10302F;--soft:#4A6260;--altin:#E8AE3C;--altin-yazi:#2A1C04;--turkuaz:#1F6F6B;--acik:#9FD6CC;--cizgi:#A9BDB8}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Source Serif Pro",Georgia,serif}
-.page{max-width:720px;margin:24px auto;padding:28px 20px;border:3px double var(--red)}
-header{text-align:center;border-bottom:1.5px solid var(--ink);padding-bottom:14px;margin-bottom:22px}
-.brand{font:700 30px/1.1 "Source Sans Pro",Arial,sans-serif;letter-spacing:2px;color:var(--blue);margin:0}
-.sub{font:600 12px "Source Sans Pro",Arial,sans-serif;letter-spacing:2.4px;color:var(--ink-soft);margin-top:6px}
-h1{font:700 22px "Source Sans Pro",Arial,sans-serif;color:var(--red);letter-spacing:1px}
-h2{font:700 16px "Source Sans Pro",Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;margin-top:28px;border-bottom:1px solid var(--paper-dark);padding-bottom:4px}
-a{color:var(--blue)}
-.lang{font:600 13px "Source Sans Pro",Arial,sans-serif;text-align:right;margin-bottom:8px}
-footer{margin-top:32px;font:12px "Source Sans Pro",Arial,sans-serif;color:var(--ink-soft);text-align:center;border-top:1px solid var(--paper-dark);padding-top:12px}
+html{background:var(--gece);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--gece);color:var(--ink);font:400 16px/1.65 Geologica,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--turkuaz);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--altin);outline-offset:3px;border-radius:4px}
+.top{color:#fff;padding:20px 20px 36px;text-align:center}
+.bar{max-width:960px;margin:0 auto 28px;display:flex;justify-content:space-between;gap:16px;font-size:14px}
+.top a{color:var(--acik)}
+.icon{display:block;width:112px;height:112px;margin:0 auto 18px;border-radius:25px}
+.top h1{margin:0;font-size:clamp(30px,7vw,44px);line-height:1.15;font-weight:400}
+.top h1 b{font-weight:700}
+.lead{max-width:34em;margin:14px auto 0;color:var(--acik)}
+.button{display:inline-block;margin-top:24px;padding:14px 24px;border-radius:14px;background:var(--altin);color:var(--altin-yazi)!important;font-weight:700;text-decoration:none}
+.panel{background:var(--kirec);border-radius:28px 28px 0 0;padding:36px 20px 28px}
+.in{max-width:960px;margin:0 auto}
+.text{max-width:700px}
+h2{margin:44px 0 14px;font-size:22px;line-height:1.3}
+.in>h2:first-child{margin-top:0}
+p{margin:0 0 14px}
+li{margin-bottom:6px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.shots li{margin:0;text-align:center;font-size:14px;color:var(--soft)}
+.shots img{display:block;width:100%;height:auto;margin-bottom:10px;border-radius:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--kart);border-radius:18px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--soft)}
+.contact{background:var(--kart);border-radius:18px;padding:24px 20px}
+.contact p:last-child{margin:0}
+.mail{font-size:18px;font-weight:700}
+footer{max-width:960px;margin:44px auto 0;padding-top:18px;border-top:1px solid var(--cizgi);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 20px}
+.policy .top{padding-bottom:28px}
+.policy .top h1{font-size:clamp(26px,6vw,36px);font-weight:700}
+.policy .in{max-width:700px}
+.policy h2{font-size:18px;margin:32px 0 8px}
+.policy ul{padding-left:22px}
+@media(max-width:620px){.shots{display:flex;overflow-x:auto;gap:14px;margin:0 -20px;padding:0 20px 8px;scroll-snap-type:x proximity}.shots li{flex:0 0 62%;scroll-snap-align:center}}
+.verbatim>strong:first-child{display:none}
+.verbatim hr{border:0;border-top:1px solid var(--cizgi);margin:28px 0 14px}
+.verbatim>strong{font-size:18px}
+.verbatim>strong+p,.verbatim>strong+div{margin-top:8px}
+.verbatim>br{line-height:1.2}
